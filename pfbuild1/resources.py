@@ -23,7 +23,7 @@ from __future__ import annotations
 
 from importlib.resources import files
 
-PACKAGE_NAME: str = "plname"
+PACKAGE_NAME: str = "pfbuild1"
 DATA_DIRECTORY: str = "data"
 BANNER_FILE: str = "banner.txt"
 

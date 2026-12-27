@@ -19,12 +19,12 @@ from pathlib import Path
 import pytest
 from chris_plugin.parameters import serialize
 
-from plname import RunSummary, __version__, run_execute
-from plname.counting import frequencies_rank, occurrences_count, words_count
-from plname.plname import EXIT_FAILED, EXIT_OK, EXIT_USAGE, main, parser
-from plname.resources import banner_read
+from pfbuild1 import RunSummary, __version__, run_execute
+from pfbuild1.counting import frequencies_rank, occurrences_count, words_count
+from pfbuild1.pfbuild1 import EXIT_FAILED, EXIT_OK, EXIT_USAGE, main, parser
+from pfbuild1.resources import banner_read
 
-IMAGE: str = f"docker.io/fnndsc/pl-plname:{__version__}"
+IMAGE: str = f"docker.io/rudolphpienaar/pl-pfbuild1:{__version__}"
 
 
 @pytest.fixture(name="tree")
@@ -153,8 +153,8 @@ def test_chris_plugin_info_describesThePlugin() -> None:
     assert result.returncode == 0, result.stderr
     description = json.loads(result.stdout)
     assert description["type"] == "ds"
-    assert description["selfexec"] == "plname"
+    assert description["selfexec"] == "pfbuild1"
     assert description["version"] == __version__
-    assert description["documentation"] == "https://github.com/FNNDSC/pl-plname"
-    assert description["authors"] == "FNNDSC <dev@babyMRI.org>"
+    assert description["documentation"] == "https://github.com/rudolphpienaar/pl-pfbuild1"
+    assert description["authors"] == "rudolphpienaar <rudolph.pienaar@gmail.com>"
     assert description["license"] == "MIT"

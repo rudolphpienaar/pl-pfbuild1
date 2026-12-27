@@ -1,4 +1,4 @@
-"""Counting: the part of plname that knows nothing about files or ChRIS.
+"""Counting: the part of pfbuild1 that knows nothing about files or ChRIS.
 
 An example, here to show that a plugin may have as many directories of code as
 it needs. Nothing lists it anywhere: ``pyproject.toml`` installs every package
@@ -11,7 +11,7 @@ Key components:
     - frequencies_rank: the most frequent words in a string.
 
 Typical usage:
-    from plname.counting import occurrences_count
+    from pfbuild1.counting import occurrences_count
 
     occurrences_count("a ChRIS plugin", "ChRIS")
 
@@ -21,6 +21,6 @@ Dependencies:
 
 from __future__ import annotations
 
-from plname.counting.words import frequencies_rank, occurrences_count, words_count
+from pfbuild1.counting.words import frequencies_rank, occurrences_count, words_count
 
 __all__: list[str] = ["frequencies_rank", "occurrences_count", "words_count"]

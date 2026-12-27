@@ -1,9 +1,9 @@
-"""The records plname returns.
+"""The records pfbuild1 returns.
 
 Every value that crosses a function boundary and is more than a number or a
 string is one of these, so a caller reads field names instead of remembering
 what a tuple position or a dictionary key means. The options record is not
-here: it lives in ``plname.py``, beside the function that reads it.
+here: it lives in ``pfbuild1.py``, beside the function that reads it.
 
 Key components:
     - WordFrequency: one word and how often it occurs.

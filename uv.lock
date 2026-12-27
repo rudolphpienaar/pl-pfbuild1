@@ -65,7 +65,7 @@ wheels = [
 ]
 
 [[package]]
-name = "plname"
+name = "pfbuild1"
 source = { editable = "." }
 dependencies = [
     { name = "chris-plugin" },

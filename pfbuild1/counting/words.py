@@ -19,7 +19,7 @@ from __future__ import annotations
 import re
 from collections import Counter
 
-from plname.models import WordFrequency
+from pfbuild1.models import WordFrequency
 
 WORD_PATTERN: re.Pattern[str] = re.compile(r"\w+")
 

@@ -24,7 +24,7 @@ permissions:
   contents: read
 
 env:
-  PACKAGE: plname
+  PACKAGE: pfbuild1
   # "false": lint and style findings are reported but do not fail the build.
   # "true": they do. Tests always count.
   STRICT_LINT: "false"
@@ -129,7 +129,7 @@ jobs:
           cache-to: type=gha,mode=max
 
       # The guard against "works in the checkout, broken in the image". Only
-      # tests/ is mounted, so `import plname` can find nothing but the installed
+      # tests/ is mounted, so `import pfbuild1` can find nothing but the installed
       # package: a subpackage or a data file that was not packaged fails here.
       - name: Test inside the image
         run: |
